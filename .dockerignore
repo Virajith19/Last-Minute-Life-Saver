@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.gitignore
+npm-debug.log
+.env
+.env.local
+.DS_Store
+README.md
+SUBMISSION.md
+PROJECT_DESCRIPTION.md
+DEPLOY_GOOGLE_CLOUD.md
